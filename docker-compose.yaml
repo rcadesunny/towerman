@@ -1,17 +1,17 @@
 services:
   postgres:
     image: postgres:16-alpine
-    container_name: atropos-postgres
+    container_name: towerman-postgres
     environment:
-      POSTGRES_DB: atropos
-      POSTGRES_USER: atropos
-      POSTGRES_PASSWORD: atropos
+      POSTGRES_DB: towerman
+      POSTGRES_USER: towerman
+      POSTGRES_PASSWORD: towerman
     ports:
       - "5432:5432"
     volumes:
-      - atropos-pgdata:/var/lib/postgresql/data
+      - towerman-pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U atropos -d atropos"]
+      test: ["CMD-SHELL", "pg_isready -U towerman -d towerman"]
       interval: 5s
       timeout: 3s
       retries: 10
@@ -19,4 +19,4 @@ services:
     mem_limit: 256m
 
 volumes:
-  atropos-pgdata:
+  towerman-pgdata:

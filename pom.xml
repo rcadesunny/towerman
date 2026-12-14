@@ -12,12 +12,12 @@
         <relativePath/>
     </parent>
 
-    <groupId>dev.sunny.atropos</groupId>
-    <artifactId>atropos</artifactId>
+    <groupId>dev.sunny.towerman</groupId>
+    <artifactId>towerman</artifactId>
     <version>0.1.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>atropos</name>
+    <name>towerman</name>
     <description>Distributed job scheduler with lease fencing</description>
 
     <properties>
@@ -26,7 +26,7 @@
     </properties>
 
     <modules>
-        <module>atropos-core</module>
+        <module>towerman-core</module>
     </modules>
 
 </project>
