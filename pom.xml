@@ -27,6 +27,7 @@
 
     <modules>
         <module>towerman-core</module>
+        <module>towerman-store-postgres</module>
     </modules>
 
 </project>
