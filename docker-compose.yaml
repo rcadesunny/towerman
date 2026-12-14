@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: atropos-postgres
+    environment:
+      POSTGRES_DB: atropos
+      POSTGRES_USER: atropos
+      POSTGRES_PASSWORD: atropos
+    ports:
+      - "5432:5432"
+    volumes:
+      - atropos-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atropos -d atropos"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    cpus: "0.5"
+    mem_limit: 256m
+
+volumes:
+  atropos-pgdata:
